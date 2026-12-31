@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Happy New Year 2027 · Gửi Van Anh</title>
+  <meta name="description" content="Lời chúc năm mới 2027 gửi Van Anh">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎆</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;0,900;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <header class="nav">
+    <nav aria-label="Điều hướng">
+      <a href="#home">Giao thừa</a>
+      <a href="#wishes">Lời chúc</a>
+      <a href="#time">Thời gian</a>
+      <a href="#finale">Lời kết</a>
+    </nav>
+    <div class="controls">
+      <button type="button" id="soundBtn" class="chip" aria-pressed="false">🔇 Âm thanh: tắt</button>
+      <button type="button" id="autoBtn" class="chip" aria-pressed="false">🎆 Bắn liên tục: tắt</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <p class="eyebrow">HAPPY NEW YEAR</p>
+      <h1 class="year" aria-label="2027">2027</h1>
+      <h2>Chúc Mừng Năm Mới 2027, <span class="name">Van Anh</span>!</h2>
+      <p class="lead">Tuổi 17 là lúc thế năng đang đầy. Năm nay, cứ tự tin chuyển nó thành động năng và bay thật xa.</p>
+      <a class="btn" href="#wishes">Khám phá lời chúc</a>
+      <p class="hint">Chạm vào bầu trời để bắn pháo hoa</p>
+    </section>
+
+    <section id="wishes">
+      <div class="reveal">
+        <p class="eyebrow">Định luật năm mới</p>
+        <h2>Bốn lời chúc dành cho <span class="name">Van Anh</span></h2>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <p class="formula">ΣF = 0</p>
+          <h3>Bình an &amp; hạnh phúc</h3>
+          <p>Mong mọi áp lực đều có lực cân bằng, để lòng bạn luôn ở trạng thái yên ổn.</p>
+        </article>
+        <article class="card reveal">
+          <p class="formula">f = f₀</p>
+          <h3>Thành công trong học tập</h3>
+          <p>Mong công sức của bạn cộng hưởng đúng tần số với đề thi, cho biên độ điểm số đạt cực đại.</p>
+        </article>
+        <article class="card reveal">
+          <p class="formula">x = A·cos(ωt + φ)</p>
+          <h3>Sức khỏe &amp; may mắn</h3>
+          <p>Ăn ngủ điều hòa như một dao động đẹp, còn may mắn thì luôn cùng pha với bạn.</p>
+        </article>
+        <article class="card reveal">
+          <p class="formula">v₀ = 0 → a &gt; 0</p>
+          <h3>Khởi đầu mới đầy hy vọng</h3>
+          <p>Bắt đầu từ đâu cũng được, chỉ cần gia tốc dương là mỗi ngày bạn lại tiến nhanh hơn.</p>
+        </article>
+      </div>
+
+      <div class="exam glass reveal">
+        <p class="eyebrow">Nhiệm vụ đặc biệt</p>
+        <h3>Chinh phục VSAT môn Vật lí 🚀</h3>
+        <p>Chúc <span class="name">Van Anh</span> đọc đề sắc như tia laser, đổi đơn vị không sót lần nào, tính toán ít sai số và tâm lí vững như vật có quán tính lớn: đề khó tới đâu cũng không bị lung lay.</p>
+        <ul>
+          <li><b>Ma sát với đề:</b> μ ≈ 0, làm bài trơn tru.</li>
+          <li><b>Công suất não:</b> ổn định đến câu cuối.</li>
+          <li><b>Nhiệt độ đầu:</b> luôn mát, dù câu hỏi có nóng.</li>
+        </ul>
+      </div>
+
+      <div class="generator glass reveal">
+        <p id="randomWish" aria-live="polite">Bấm nút để nhận một lời chúc từ vũ trụ.</p>
+        <button type="button" id="wishBtn" class="btn">Tạo lời chúc ngẫu nhiên</button>
+      </div>
+    </section>
+
+    <section id="time">
+      <div class="glass clock reveal">
+        <p class="eyebrow">Giờ Việt Nam (UTC+7)</p>
+        <h2 id="clockTitle">Đếm ngược đến giao thừa 2027</h2>
+        <p id="clockMessage"></p>
+        <div class="units">
+          <div><strong id="d">--</strong><span>ngày</span></div>
+          <div><strong id="h">--</strong><span>giờ</span></div>
+          <div><strong id="m">--</strong><span>phút</span></div>
+          <div><strong id="s">--</strong><span>giây</span></div>
+        </div>
+        <p id="physicsFact" class="fact"></p>
+      </div>
+      <div class="facts">
+        <article class="card reveal">
+          <p class="formula">17 × 2π × 1 AU</p>
+          <h3>17 vòng quanh Mặt Trời</h3>
+          <p>Tròn 17 tuổi nghĩa là bạn đã cùng Trái Đất đi khoảng 16 tỉ km. Một phi hành gia kì cựu đấy!</p>
+        </article>
+        <article class="card reveal">
+          <p class="formula">E = hf</p>
+          <h3>Vì sao pháo hoa có màu?</h3>
+          <p>Electron bị kích thích rồi trở về mức thấp hơn và phát photon. Stronti cho màu đỏ, natri cho vàng, bari cho xanh lá.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="finale" class="finale">
+      <div class="reveal">
+        <p class="lead">Chúc <span class="name">Van Anh</span> một năm 2027 rực rỡ: bình an trong lòng, vững vàng trong phòng thi, và đủ vận tốc để chạm tới ước mơ.</p>
+        <h2 class="big">HAPPY NEW YEAR<br>2027</h2>
+        <button type="button" id="finaleBtn" class="btn">Bắn pháo hoa chúc mừng</button>
+      </div>
+    </section>
+  </main>
+
+  <noscript><p class="noscript">Hãy bật JavaScript để xem pháo hoa và đồng hồ.</p></noscript>
+</body>
+</html>
